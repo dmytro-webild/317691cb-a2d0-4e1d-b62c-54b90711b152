@@ -39,7 +39,7 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardCarousel
       background={{ variant: "sparkles-gradient" }}
-      title="Seu Pedido #SK-88291 Foi Confirmado!"
+      title="Pedido Confirmado!"
       description="Parabéns! Seu pedido #SK-88291 foi confirmado com sucesso. Nossa equipe já está processando tudo e você receberá atualizações em tempo real pelo seu WhatsApp. A entrega estimada para sua região é de 3 a 5 dias úteis após o despacho."
       tag="Sucesso no seu pedido!"
       tagIcon={Check}
@@ -78,7 +78,7 @@ export default function LandingPage() {
       iconClassName="text-cyan-400"
       features={[
         { title: "Processamento Concluído", description: "Seu pedido foi aprovado e agora segue para a área de embalagem blindada.", media: { imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-break-gym_23-2148024284.jpg?_wi=1" }, items: [{ icon: Package, text: "Qualidade Premium" }], reverse: false },
-        { title: "Suporte via WhatsApp", description: "Qualquer dúvida sobre a entrega, basta clicar no botão abaixo para falar com nosso time de especialistas.", media: { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-water-bottle_23-2149734741.jpg?_wi=1" }, items: [{ icon: MessageSquare, text: "Atendimento humano" }], reverse: true },
+        { title: "Suporte via WhatsApp", description: "Qualquer dúvida sobre a entrega, basta clicar no botão abaixo para falar com nosso time de especialistas. Garantimos atendimento em até 10 minutos para sua tranquilidade.", media: { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-water-bottle_23-2149734741.jpg?_wi=1" }, items: [{ icon: MessageSquare, text: "Atendimento humano" }], reverse: true },
       ]}
       title="O que acontece agora?"
       description="Acompanhe cada etapa até a entrega no seu endereço. Em caso de dúvidas sobre o status, rastreamento ou alterações no pedido, clique abaixo para abrir uma conversa direta no nosso WhatsApp e resolver tudo rapidamente com nossa equipe."
