@@ -7,7 +7,7 @@ import HeroBillboardCarousel from '@/components/sections/hero/HeroBillboardCarou
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
 import FeatureCardTen from '@/components/sections/feature/FeatureCardTen';
-import { Check, Package, Zap, MessageSquare } from "lucide-react";
+import { Check, Package, MessageSquare } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -30,6 +30,7 @@ export default function LandingPage() {
         { name: "Início", id: "hero" },
         { name: "Produtos", id: "products" },
         { name: "Status", id: "features" },
+        { name: "Checkout", id: "/checkout" },
       ]}
       brandName="SHARK"
     />
