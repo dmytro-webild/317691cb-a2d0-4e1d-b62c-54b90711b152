@@ -12,7 +12,7 @@ import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatin
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardTwelve from '@/components/sections/testimonial/TestimonialCardTwelve';
-import { CheckCircle, Clock, Shield, TrendingUp, Truck, Zap, MessageSquare, Package, Home } from "lucide-react";
+import { CheckCircle, Shield, Zap, MessageSquare, Package, Home } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -23,9 +23,9 @@ export default function LandingPage() {
         contentWidth="mediumLarge"
         sizing="mediumLargeSizeMediumTitles"
         background="floatingGradient"
-        cardStyle="layered-gradient"
-        primaryButtonStyle="flat"
-        secondaryButtonStyle="solid"
+        cardStyle="glass-elevated"
+        primaryButtonStyle="primary-glow"
+        secondaryButtonStyle="glass"
         headingFontWeight="semibold"
     >
       <ReactLenis root>
@@ -66,7 +66,8 @@ export default function LandingPage() {
       animationType="slide-up"
       textboxLayout="split"
       gridVariant="two-columns-alternating-heights"
-      useInvertedBackground={false}
+      useInvertedBackground={true}
+      cardClassName="border-2 border-cyan-500 shadow-[0_0_15px_rgba(6,182,212,0.5)]"
       products={[
         { id: "p1", name: "Shark Whey Protein", price: "R$ 159,90", imageSrc: "http://img.b2bpic.net/free-photo/plastic-jar_187299-45986.jpg" },
         { id: "p2", name: "Shark Creatina Pro", price: "R$ 99,90", imageSrc: "http://img.b2bpic.net/free-photo/bald-muscular-man-holding-chain_23-2147687680.jpg" },
@@ -85,31 +86,11 @@ export default function LandingPage() {
       animationType="slide-up"
       textboxLayout="split"
       useInvertedBackground={false}
+      iconClassName="text-cyan-400"
       features={[
-        {
-          title: "Garantia Shark", description: "Produto 100% original. Qualidade, procedência e autenticidade que seu corpo merece.", media: { imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-break-gym_23-2148024284.jpg" },
-          items: [
-            { icon: Shield, text: "Originalidade garantida" },
-            { icon: CheckCircle, text: "Certificado de procedência" },
-          ],
-          reverse: false
-        },
-        {
-          title: "Conectado a Você", description: "Suporte via WhatsApp para dúvidas rápidas e pós-venda automático em todas as etapas.", media: { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-water-bottle_23-2149734741.jpg" },
-          items: [
-            { icon: MessageSquare, text: "Atendimento via WhatsApp" },
-            { icon: Zap, text: "Pós-venda automatizado" },
-          ],
-          reverse: true
-        },
-        {
-          title: "Flexibilidade Total", description: "Retire na loja para maior agilidade ou receba com toda comodidade no seu endereço.", media: { imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-sand-bowls-spoon_23-2148724083.jpg" },
-          items: [
-            { icon: Home, text: "Retirada na loja física" },
-            { icon: Package, text: "Entrega expressa em casa" },
-          ],
-          reverse: false
-        },
+        { title: "Garantia Shark", description: "Produto 100% original. Qualidade, procedência e autenticidade que seu corpo merece.", media: { imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-break-gym_23-2148024284.jpg" }, items: [{ icon: Shield, text: "Originalidade garantida" }, { icon: CheckCircle, text: "Certificado de procedência" }], reverse: false },
+        { title: "Conectado a Você", description: "Suporte via WhatsApp para dúvidas rápidas e pós-venda automático em todas as etapas.", media: { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-water-bottle_23-2149734741.jpg" }, items: [{ icon: MessageSquare, text: "Atendimento via WhatsApp" }, { icon: Zap, text: "Pós-venda automatizado" }], reverse: true },
+        { title: "Flexibilidade Total", description: "Retire na loja para maior agilidade ou receba com toda comodidade no seu endereço.", media: { imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-sand-bowls-spoon_23-2148724083.jpg" }, items: [{ icon: Home, text: "Retirada na loja física" }, { icon: Package, text: "Entrega expressa em casa" }], reverse: false },
       ]}
       title="Diferenciais que tornam nossa marca única"
       description="Mais do que suplementos, oferecemos uma jornada completa com suporte, agilidade e confiança total."
@@ -118,9 +99,11 @@ export default function LandingPage() {
 
   <div id="metrics" data-section="metrics">
       <MetricCardSeven
-      animationType="slide-up"
+      animationType="depth-3d"
       textboxLayout="split"
-      useInvertedBackground={false}
+      useInvertedBackground={true}
+      cardClassName="bg-black/40 backdrop-blur-md border border-cyan-900/50"
+      valueClassName="text-cyan-400 font-bold"
       metrics={[
         { id: "m1", value: "10.000+", title: "Atletas Transformados", items: ["Resultados provados"] },
         { id: "m2", value: "98%", title: "Padrão de Pureza", items: ["Elite em matérias-primas"] },
@@ -134,6 +117,7 @@ export default function LandingPage() {
   <div id="testimonials" data-section="testimonials">
       <TestimonialCardTwelve
       useInvertedBackground={false}
+      cardClassName="bg-white/5 backdrop-blur-xl border border-white/10"
       testimonials={[
         { id: "t1", name: "Lucas S.", imageSrc: "http://img.b2bpic.net/free-photo/sexy-slim-blonde-girl-sportswear-posing-studio-isolated-dark-background_613910-18418.jpg" },
         { id: "t2", name: "Mariana R.", imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-fit-man-gym_23-2149445953.jpg" },
@@ -144,17 +128,15 @@ export default function LandingPage() {
       ]}
       cardTitle="Quem alcançou o topo com a gente"
       cardTag="Comunidade Shark"
-      cardAnimation="slide-up"
+      cardAnimation="blur-reveal"
     />
   </div>
 
   <div id="social-proof" data-section="social-proof">
       <SocialProofOne
       textboxLayout="split"
-      useInvertedBackground={false}
-      names={[
-        "Academia X", "Strong Gym", "CrossFit Pro", "Elite Bodybuilding", "Supps Retail", "Team Shark", "Muscle Central"]
-      }
+      useInvertedBackground={true}
+      names={["Academia X", "Strong Gym", "CrossFit Pro", "Elite Bodybuilding", "Supps Retail", "Team Shark", "Muscle Central"]}
       title="Marcas aliadas na sua performance"
       description="Parceiros estratégicos unidos pelo mesmo propósito: excelência."
     />
@@ -178,8 +160,8 @@ export default function LandingPage() {
 
   <div id="contact" data-section="contact">
       <ContactText
-      useInvertedBackground={false}
-      background={{ variant: "gradient-bars" }}
+      useInvertedBackground={true}
+      background={{ variant: "sparkles-gradient" }}
       text="Parar agora ou evoluir sempre?"
       buttons={[{ text: "GARANTIR O MEU", href: "#" }]}
     />
