@@ -3,9 +3,9 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
-import TestimonialAboutCard from '@/components/sections/about/TestimonialAboutCard';
+import TestimonialCardFifteen from '@/components/sections/testimonial/TestimonialCardFifteen';
 import FooterCard from '@/components/sections/footer/FooterCard';
-import { Info, Target } from "lucide-react";
+import { Info } from "lucide-react";
 
 export default function AboutPage() {
   return (
@@ -33,15 +33,14 @@ export default function AboutPage() {
           />
         </div>
         <div id="about" data-section="about">
-          <TestimonialAboutCard 
-            tag="Sobre Nós"
-            tagIcon={Info}
-            title="Shark Suplementos: Performance Inegociável"
-            description="Nascemos para atender atletas que exigem qualidade máxima. Nossos suplementos são desenvolvidos com tecnologia de ponta para garantir resultados reais."
-            subdescription="Estamos no mercado há mais de 10 anos transformando corpos e vidas através da nutrição de elite."
-            icon={Target}
-            videoSrc="https://player.vimeo.com/video/123456789"
-            videoAriaLabel="Vídeo sobre a Shark Suplementos"
+          <TestimonialCardFifteen 
+            testimonial="Shark Suplementos: Performance Inegociável. Nascemos para atender atletas que exigem qualidade máxima. Nossos suplementos são desenvolvidos com tecnologia de ponta para garantir resultados reais."
+            rating={5}
+            author="Shark Suplementos Team"
+            avatars={[{ src: "https://images.unsplash.com/photo-1541534741688-6078c6bfb5f5?q=80&w=200&h=200&auto=format&fit=crop", alt: "Shark Team" }]}
+            ratingAnimation="slide-up"
+            avatarsAnimation="slide-up"
+            useInvertedBackground={false}
           />
         </div>
         <div id="footer" data-section="footer">
