@@ -73,7 +73,7 @@ export default function LandingPage() {
   <div id="features" data-section="features">
       <FeatureCardTen
       animationType="slide-up"
-      textboxLayout="split"
+      textboxLayout="split-actions"
       useInvertedBackground={false}
       iconClassName="text-cyan-400"
       features={[
