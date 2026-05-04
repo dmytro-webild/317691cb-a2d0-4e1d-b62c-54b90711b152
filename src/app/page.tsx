@@ -12,7 +12,7 @@ import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatin
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardTwelve from '@/components/sections/testimonial/TestimonialCardTwelve';
-import { CheckCircle, Clock, Shield, TrendingUp, Truck, Zap } from "lucide-react";
+import { CheckCircle, Clock, Shield, TrendingUp, Truck, Zap, MessageSquare, Package, Home } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -34,6 +34,7 @@ export default function LandingPage() {
       navItems={[
         { name: "Início", id: "hero" },
         { name: "Produtos", id: "products" },
+        { name: "Diferenciais", id: "features" },
         { name: "Resultados", id: "metrics" },
         { name: "Depoimentos", id: "testimonials" },
       ]}
@@ -45,7 +46,9 @@ export default function LandingPage() {
       <HeroBillboardCarousel
       background={{ variant: "sparkles-gradient" }}
       title="Performance, força e resultado real"
-      description="Suplementos selecionados para quem não aceita ficar na média. Mais de 10000 clientes já evoluíram com a gente."
+      description="Suplementos selecionados para quem não aceita ficar na média. Retire na loja ou receba no conforto da sua casa!"
+      tag="Obrigado pela sua compra! Agora escolha como deseja receber seu pedido."
+      tagAnimation="blur-reveal"
       buttons={[{ text: "QUERO RESULTADO", href: "#products" }]}
       mediaItems={[
         { imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-drinking-juice-food-complements_23-2149103205.jpg", imageAlt: "Athlete performance" },
@@ -84,32 +87,32 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Pureza Absoluta", description: "Cada dose contém exatamente o que promete, sem enchimentos. Sua performance não admite falhas.", media: { imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-break-gym_23-2148024284.jpg" },
+          title: "Garantia Shark", description: "Produto 100% original. Qualidade, procedência e autenticidade que seu corpo merece.", media: { imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-break-gym_23-2148024284.jpg" },
           items: [
-            { icon: Shield, text: "Qualidade certificada e garantida" },
-            { icon: CheckCircle, text: "Zero subprodutos desnecessários" },
+            { icon: Shield, text: "Originalidade garantida" },
+            { icon: CheckCircle, text: "Certificado de procedência" },
           ],
           reverse: false
         },
         {
-          title: "Potência Explosiva", description: "Desenvolvido com tecnologia de absorção ultra rápida para ganhos reais de força e volume muscular.", media: { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-water-bottle_23-2149734741.jpg" },
+          title: "Conectado a Você", description: "Suporte via WhatsApp para dúvidas rápidas e pós-venda automático em todas as etapas.", media: { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-water-bottle_23-2149734741.jpg" },
           items: [
-            { icon: Zap, text: "Energia que dura até o fim do treino" },
-            { icon: TrendingUp, text: "Recuperação acelerada e eficiente" },
+            { icon: MessageSquare, text: "Atendimento via WhatsApp" },
+            { icon: Zap, text: "Pós-venda automatizado" },
           ],
           reverse: true
         },
         {
-          title: "Logística de Elite", description: "Enviamos em até 24h para que seu cronograma de treino nunca sofra pausas por falta de suplemento.", media: { imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-sand-bowls-spoon_23-2148724083.jpg" },
+          title: "Flexibilidade Total", description: "Retire na loja para maior agilidade ou receba com toda comodidade no seu endereço.", media: { imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-sand-bowls-spoon_23-2148724083.jpg" },
           items: [
-            { icon: Truck, text: "Rastreio completo em tempo real" },
-            { icon: Clock, text: "Compromisso inegociável com prazos" },
+            { icon: Home, text: "Retirada na loja física" },
+            { icon: Package, text: "Entrega expressa em casa" },
           ],
           reverse: false
         },
       ]}
-      title="Por que somos a escolha dos que vencem"
-      description="Se o seu objetivo é superar seus próprios limites, você precisa de suplementos que não brincam de ser eficazes."
+      title="Diferenciais que tornam nossa marca única"
+      description="Mais do que suplementos, oferecemos uma jornada completa com suporte, agilidade e confiança total."
     />
   </div>
 
