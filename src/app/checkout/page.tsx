@@ -5,7 +5,7 @@ import ReactLenis from "lenis/react";
 import ContactForm from '@/components/form/ContactForm';
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import FooterCard from '@/components/sections/footer/FooterCard';
-import { User, Mail, Phone, MapPin, Truck } from "lucide-react";
+import { User, Truck } from "lucide-react";
 
 export default function CheckoutPage() {
   return (
@@ -43,6 +43,7 @@ export default function CheckoutPage() {
               inputPlaceholder="Seu nome completo"
               buttonText="Continuar para Pagamento"
               className="mb-12"
+              useInvertedBackground={false}
             />
 
             <ContactForm 
@@ -52,6 +53,7 @@ export default function CheckoutPage() {
               tagIcon={Truck}
               inputPlaceholder="Selecione: Padrão, Expresso ou Retirada"
               buttonText="Confirmar Entrega"
+              useInvertedBackground={false}
             />
           </div>
         </div>
