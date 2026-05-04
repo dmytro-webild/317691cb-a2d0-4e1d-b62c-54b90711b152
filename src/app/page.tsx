@@ -58,7 +58,7 @@ export default function LandingPage() {
       <ProductCardThree
       animationType="slide-up"
       textboxLayout="split"
-      gridVariant="three-columns-all-equal-width"
+      gridVariant="two-columns-alternating-heights"
       useInvertedBackground={true}
       cardClassName="border border-cyan-500/30 bg-background/50 backdrop-blur-sm"
       products={[
@@ -81,7 +81,7 @@ export default function LandingPage() {
         { title: "Suporte via WhatsApp", description: "Qualquer dúvida sobre a entrega, basta clicar no botão abaixo para falar com nosso time de especialistas.", media: { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-water-bottle_23-2149734741.jpg?_wi=1" }, items: [{ icon: MessageSquare, text: "Atendimento humano" }], reverse: true },
       ]}
       title="O que acontece agora?"
-      description="Acompanhe cada etapa até a entrega no seu endereço."
+      description="Acompanhe cada etapa até a entrega no seu endereço. Em caso de dúvidas sobre o status, rastreamento ou alterações no pedido, clique abaixo para abrir uma conversa direta no nosso WhatsApp e resolver tudo rapidamente com nossa equipe."
       buttons={[{ text: "FALAR COM UM ESPECIALISTA", href: "https://wa.me/5500000000000" }]}
     />
   </div>
