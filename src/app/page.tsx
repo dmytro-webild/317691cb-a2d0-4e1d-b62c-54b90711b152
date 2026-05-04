@@ -58,7 +58,7 @@ export default function LandingPage() {
       <ProductCardThree
       animationType="slide-up"
       textboxLayout="split"
-      gridVariant="two-columns-alternating-heights"
+      gridVariant="three-columns-all-equal-width"
       useInvertedBackground={true}
       cardClassName="border border-cyan-500/30 bg-background/50 backdrop-blur-sm"
       products={[
