@@ -40,7 +40,7 @@ export default function LandingPage() {
       <HeroBillboardCarousel
       background={{ variant: "sparkles-gradient" }}
       title="Pedido Confirmado!"
-      description="Parabéns! Seu pedido #SK-88291 foi confirmado com sucesso. Nossa equipe já está processando tudo e você receberá atualizações em tempo real pelo seu WhatsApp."
+      description="Parabéns! Seu pedido #SK-88291 foi confirmado com sucesso. Nossa equipe já está processando tudo e você receberá atualizações em tempo real pelo seu WhatsApp. A entrega estimada para sua região é de 3 a 5 dias úteis após o despacho."
       tag="Sucesso no seu pedido!"
       tagIcon={Check}
       tagAnimation="blur-reveal"
@@ -66,7 +66,7 @@ export default function LandingPage() {
         { id: "p2", name: "Shark Creatina Pro", price: "R$ 99,90", imageSrc: "http://img.b2bpic.net/free-photo/bald-muscular-man-holding-chain_23-2147687680.jpg" }
       ]}
       title="Itens do seu Pedido"
-      description="Resumo rápido do que você comprou."
+      description="Resumo rápido do que você comprou. Acompanhe a entrega destes itens no seu painel de cliente."
     />
   </div>
 
