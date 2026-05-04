@@ -8,23 +8,29 @@ import FooterCard from '@/components/sections/footer/FooterCard';
 
 export default function AboutPage() {
   return (
-    <ThemeProvider>
+    <ThemeProvider defaultButtonVariant="text-stagger" defaultTextAnimation="entrance-slide" borderRadius="rounded" contentWidth="medium" sizing="medium" background="circleGradient" cardStyle="glass-elevated" primaryButtonStyle="gradient" secondaryButtonStyle="glass" headingFontWeight="normal">
       <ReactLenis root>
-        <NavbarLayoutFloatingOverlay
+        <div id="nav" data-section="nav">
+          <NavbarLayoutFloatingOverlay
             navItems={[
                 { name: "Início", id: "/" },
-                { name: "Produtos", id: "/" },
-                { name: "Resultados", id: "/" },
-                { name: "Depoimentos", id: "/" },
                 { name: "Sobre", id: "/about" },
                 { name: "Contato", id: "/contact" },
+                { name: "Termos", id: "/terms-of-service" },
+                { name: "Privacidade", id: "/privacy-policy" }
             ]}
             brandName="SHARK"
-        />
-        <InlineImageSplitTextAbout
+          />
+        </div>
+        <div id="about-section" data-section="about-section">
+          <InlineImageSplitTextAbout
             heading={[{ type: 'text', content: 'Sobre a SHARK Suplementos' }]}
-        />
-        <FooterCard logoText="SHARK" />
+            useInvertedBackground={false}
+          />
+        </div>
+        <div id="footer" data-section="footer">
+          <FooterCard logoText="SHARK" />
+        </div>
       </ReactLenis>
     </ThemeProvider>
   );

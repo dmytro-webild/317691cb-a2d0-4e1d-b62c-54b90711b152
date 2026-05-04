@@ -6,14 +6,18 @@ import FooterCard from '@/components/sections/footer/FooterCard';
 
 export default function CheckoutPage() {
   return (
-    <ThemeProvider>
-      <NavbarLayoutFloatingOverlay
-        navItems={[
-          { name: "Início", id: "/" },
-          { name: "Carrinho", id: "/cart" }
-        ]}
-        brandName="SHARK"
-      />
+    <ThemeProvider defaultButtonVariant="text-stagger" defaultTextAnimation="entrance-slide" borderRadius="rounded" contentWidth="medium" sizing="medium" background="circleGradient" cardStyle="glass-elevated" primaryButtonStyle="gradient" secondaryButtonStyle="glass" headingFontWeight="normal">
+      <div id="nav" data-section="nav">
+        <NavbarLayoutFloatingOverlay
+          navItems={[
+            { name: "Início", id: "/" },
+            { name: "Carrinho", id: "/cart" },
+            { name: "Sobre", id: "/about" },
+            { name: "Contato", id: "/contact" }
+          ]}
+          brandName="SHARK"
+        />
+      </div>
       <main className="container mx-auto px-4 py-20">
         <h1 className="text-4xl font-bold mb-8">Checkout</h1>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
@@ -39,7 +43,9 @@ export default function CheckoutPage() {
           </div>
         </div>
       </main>
-      <FooterCard logoText="SHARK" />
+      <div id="footer" data-section="footer">
+        <FooterCard logoText="SHARK" />
+      </div>
     </ThemeProvider>
   );
 }
