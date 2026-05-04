@@ -45,7 +45,7 @@ export default function LandingPage() {
       tagIcon={Check}
       tagAnimation="blur-reveal"
       buttons={[
-        { text: "NOTIFICAÇÕES NO WHATSAPP", href: "https://wa.me/5500000000000" },
+        { text: "ACOMPANHAR NO WHATSAPP", href: "https://wa.me/5500000000000" },
         { text: "VOLTAR À LOJA", href: "/" }
       ]}
       mediaItems={[
