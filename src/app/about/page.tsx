@@ -5,7 +5,7 @@ import ReactLenis from "lenis/react";
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import TestimonialAboutCard from '@/components/sections/about/TestimonialAboutCard';
 import FooterCard from '@/components/sections/footer/FooterCard';
-import { Info, Target, Users } from "lucide-react";
+import { Info, Target } from "lucide-react";
 
 export default function AboutPage() {
   return (
@@ -40,7 +40,8 @@ export default function AboutPage() {
             description="Nascemos para atender atletas que exigem qualidade máxima. Nossos suplementos são desenvolvidos com tecnologia de ponta para garantir resultados reais."
             subdescription="Estamos no mercado há mais de 10 anos transformando corpos e vidas através da nutrição de elite."
             icon={Target}
-            imageSrc="http://img.b2bpic.net/free-photo/muscular-man-working-out-gym_23-2148417937.jpg"
+            videoSrc="https://player.vimeo.com/video/123456789"
+            videoAriaLabel="Vídeo sobre a Shark Suplementos"
           />
         </div>
         <div id="footer" data-section="footer">
