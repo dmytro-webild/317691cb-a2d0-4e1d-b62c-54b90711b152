@@ -2,9 +2,9 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
-import ContactText from '@/components/sections/contact/ContactText';
 import FooterCard from '@/components/sections/footer/FooterCard';
+import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
+import { ContactForm } from "@/components/form/ContactForm";
 
 export default function CheckoutPage() {
   return (
@@ -23,28 +23,30 @@ export default function CheckoutPage() {
       <ReactLenis root>
         <div id="nav" data-section="nav">
             <NavbarLayoutFloatingOverlay
-                navItems={[
-                    { name: "Início", id: "/" },
-                    { name: "Produtos", id: "/products" },
-                    { name: "Status", id: "/features" },
-                    { name: "Checkout", id: "/checkout" },
-                ]}
-                brandName="SHARK"
-            />
+            navItems={[
+              { name: "Início", id: "/" },
+              { name: "Checkout", id: "/checkout" },
+            ]}
+            brandName="SHARK"
+          />
         </div>
-        <div id="checkout" data-section="checkout" className="pt-32 pb-20 min-h-screen flex items-center justify-center">
-            <ContactText
-                text="Finalize seu pedido com segurança usando nossa plataforma de pagamento otimizada."
-                background={{ variant: "canvas-reveal" }}
-                buttons={[{ text: "PAGAR AGORA", href: "#" }]}
-                useInvertedBackground={false}
-            />
+
+        <div id="checkout-form" className="py-24 px-6 flex flex-col items-center">
+          <ContactForm 
+            title="Finalizar Pedido"
+            description="Preencha seus dados para concluir a compra de forma segura."
+            tag="Checkout"
+            inputPlaceholder="Seu melhor e-mail"
+            buttonText="Confirmar Pagamento"
+            onSubmit={(email) => console.log("Checkout: ", email)}
+          />
         </div>
+
         <div id="footer" data-section="footer">
             <FooterCard
-                logoText="SHARK"
-                copyrightText="© 2025 Shark Suplementos. Performance inegociável."
-            />
+            logoText="SHARK"
+            copyrightText="© 2025 Shark Suplementos. Performance inegociável."
+          />
         </div>
       </ReactLenis>
     </ThemeProvider>
