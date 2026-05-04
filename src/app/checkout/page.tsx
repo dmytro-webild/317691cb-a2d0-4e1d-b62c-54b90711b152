@@ -2,10 +2,9 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactForm from '@/components/form/ContactForm';
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
+import ContactText from '@/components/sections/contact/ContactText';
 import FooterCard from '@/components/sections/footer/FooterCard';
-import { User, Truck } from "lucide-react";
 
 export default function CheckoutPage() {
   return (
@@ -22,48 +21,26 @@ export default function CheckoutPage() {
         headingFontWeight="semibold"
     >
       <ReactLenis root>
-        <div id="nav" data-section="nav">
-            <NavbarLayoutFloatingOverlay
+        <NavbarLayoutFloatingOverlay
             navItems={[
-              { name: "Início", id: "/" },
-              { name: "Produtos", id: "/products" },
-              { name: "Checkout", id: "/checkout" }
+                { name: "Início", id: "/" },
+                { name: "Produtos", id: "/products" },
+                { name: "Status", id: "/features" },
+                { name: "Checkout", id: "/checkout" },
             ]}
             brandName="SHARK"
-          />
-        </div>
-
-        <div className="py-24 px-6 flex justify-center">
-          <div className="max-w-2xl w-full">
-            <ContactForm 
-              title="Identificação do Cliente"
-              description="Preencha seus dados para finalizarmos o seu pedido com segurança."
-              tag="Dados de Entrega"
-              tagIcon={User}
-              inputPlaceholder="Seu nome completo"
-              buttonText="Continuar para Pagamento"
-              className="mb-12"
-              useInvertedBackground={false}
+        />
+        <div className="pt-32 pb-20 min-h-screen flex items-center justify-center">
+            <ContactText
+                text="Finalize seu pedido com segurança usando nossa plataforma de pagamento otimizada."
+                background={{ variant: "canvas-reveal" }}
+                buttons={[{ text: "PAGAR AGORA", href: "#" }]}
             />
-
-            <ContactForm 
-              title="Método de Entrega"
-              description="Escolha a melhor forma de receber seus suplementos."
-              tag="Envio"
-              tagIcon={Truck}
-              inputPlaceholder="Selecione: Padrão, Expresso ou Retirada"
-              buttonText="Confirmar Entrega"
-              useInvertedBackground={false}
-            />
-          </div>
         </div>
-
-        <div id="footer" data-section="footer">
-            <FooterCard
+        <FooterCard
             logoText="SHARK"
             copyrightText="© 2025 Shark Suplementos. Performance inegociável."
-          />
-        </div>
+        />
       </ReactLenis>
     </ThemeProvider>
   );
