@@ -36,6 +36,7 @@ export default function CheckoutPage() {
             title="Finalizar Pedido"
             description="Preencha seus dados para concluir a compra de forma segura."
             tag="Checkout"
+            useInvertedBackground={false}
             inputPlaceholder="Seu melhor e-mail"
             buttonText="Confirmar Pagamento"
             onSubmit={(email) => console.log("Checkout: ", email)}
