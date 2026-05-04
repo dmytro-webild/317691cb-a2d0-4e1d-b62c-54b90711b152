@@ -49,7 +49,7 @@ export default function LandingPage() {
         { text: "VOLTAR À LOJA", href: "/" }
       ]}
       mediaItems={[
-        { imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-drinking-juice-food-complements_23-2149103205.jpg", imageAlt: "Confirmation success" }
+        { imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-drinking-juice-food-complements_23-2149103205.jpg?_wi=1", imageAlt: "Confirmation success" }
       ]}
     />
   </div>
@@ -60,10 +60,10 @@ export default function LandingPage() {
       textboxLayout="split"
       gridVariant="two-columns-alternating-heights"
       useInvertedBackground={true}
-      cardClassName="border-2 border-cyan-500 shadow-[0_0_15px_rgba(6,182,212,0.5)]"
+      cardClassName="border border-cyan-500/30 bg-background/50 backdrop-blur-sm"
       products={[
-        { id: "p1", name: "Shark Whey Protein", price: "R$ 159,90", imageSrc: "http://img.b2bpic.net/free-photo/plastic-jar_187299-45986.jpg" },
-        { id: "p2", name: "Shark Creatina Pro", price: "R$ 99,90", imageSrc: "http://img.b2bpic.net/free-photo/bald-muscular-man-holding-chain_23-2147687680.jpg" }
+        { id: "p1", name: "Shark Whey Protein", price: "R$ 159,90", imageSrc: "http://img.b2bpic.net/free-photo/plastic-jar_187299-45986.jpg?_wi=1" },
+        { id: "p2", name: "Shark Creatina Pro", price: "R$ 99,90", imageSrc: "http://img.b2bpic.net/free-photo/bald-muscular-man-holding-chain_23-2147687680.jpg?_wi=1" }
       ]}
       title="Itens do seu Pedido"
       description="Resumo rápido do que você comprou. Acompanhe a entrega destes itens no seu painel de cliente."
@@ -77,8 +77,8 @@ export default function LandingPage() {
       useInvertedBackground={false}
       iconClassName="text-cyan-400"
       features={[
-        { title: "Processamento Concluído", description: "Seu pedido foi aprovado e agora segue para a área de embalagem blindada.", media: { imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-break-gym_23-2148024284.jpg" }, items: [{ icon: Package, text: "Qualidade Premium" }], reverse: false },
-        { title: "Suporte via WhatsApp", description: "Qualquer dúvida sobre a entrega, basta clicar no botão abaixo para falar com nosso time de especialistas.", media: { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-water-bottle_23-2149734741.jpg" }, items: [{ icon: MessageSquare, text: "Atendimento humano" }], reverse: true },
+        { title: "Processamento Concluído", description: "Seu pedido foi aprovado e agora segue para a área de embalagem blindada.", media: { imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-break-gym_23-2148024284.jpg?_wi=1" }, items: [{ icon: Package, text: "Qualidade Premium" }], reverse: false },
+        { title: "Suporte via WhatsApp", description: "Qualquer dúvida sobre a entrega, basta clicar no botão abaixo para falar com nosso time de especialistas.", media: { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-water-bottle_23-2149734741.jpg?_wi=1" }, items: [{ icon: MessageSquare, text: "Atendimento humano" }], reverse: true },
       ]}
       title="O que acontece agora?"
       description="Acompanhe cada etapa até a entrega no seu endereço."
