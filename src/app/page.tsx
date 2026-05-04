@@ -39,7 +39,7 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardCarousel
       background={{ variant: "sparkles-gradient" }}
-      title="Pedido Confirmado!"
+      title="Seu Pedido #SK-88291 Foi Confirmado!"
       description="Parabéns! Seu pedido #SK-88291 foi confirmado com sucesso. Nossa equipe já está processando tudo e você receberá atualizações em tempo real pelo seu WhatsApp. A entrega estimada para sua região é de 3 a 5 dias úteis após o despacho."
       tag="Sucesso no seu pedido!"
       tagIcon={Check}
