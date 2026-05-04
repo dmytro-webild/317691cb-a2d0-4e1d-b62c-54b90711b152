@@ -21,26 +21,31 @@ export default function CheckoutPage() {
         headingFontWeight="semibold"
     >
       <ReactLenis root>
-        <NavbarLayoutFloatingOverlay
-            navItems={[
-                { name: "Início", id: "/" },
-                { name: "Produtos", id: "/products" },
-                { name: "Status", id: "/features" },
-                { name: "Checkout", id: "/checkout" },
-            ]}
-            brandName="SHARK"
-        />
-        <div className="pt-32 pb-20 min-h-screen flex items-center justify-center">
+        <div id="nav" data-section="nav">
+            <NavbarLayoutFloatingOverlay
+                navItems={[
+                    { name: "Início", id: "/" },
+                    { name: "Produtos", id: "/products" },
+                    { name: "Status", id: "/features" },
+                    { name: "Checkout", id: "/checkout" },
+                ]}
+                brandName="SHARK"
+            />
+        </div>
+        <div id="checkout" data-section="checkout" className="pt-32 pb-20 min-h-screen flex items-center justify-center">
             <ContactText
                 text="Finalize seu pedido com segurança usando nossa plataforma de pagamento otimizada."
                 background={{ variant: "canvas-reveal" }}
                 buttons={[{ text: "PAGAR AGORA", href: "#" }]}
+                useInvertedBackground={false}
             />
         </div>
-        <FooterCard
-            logoText="SHARK"
-            copyrightText="© 2025 Shark Suplementos. Performance inegociável."
-        />
+        <div id="footer" data-section="footer">
+            <FooterCard
+                logoText="SHARK"
+                copyrightText="© 2025 Shark Suplementos. Performance inegociável."
+            />
+        </div>
       </ReactLenis>
     </ThemeProvider>
   );

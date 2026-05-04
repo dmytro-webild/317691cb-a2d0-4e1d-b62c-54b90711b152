@@ -40,6 +40,7 @@ export default function ContactPage() {
             description="Dúvidas, sugestões ou suporte? Nossa equipe de especialistas está a postos para ajudar você no seu objetivo."
             buttons={[{ text: "ENVIAR MENSAGEM", href: "mailto:contato@sharksuplementos.com" }]}
             background={{ variant: "sparkles-gradient" }}
+            useInvertedBackground={false}
           />
         </div>
         <div id="footer" data-section="footer">
