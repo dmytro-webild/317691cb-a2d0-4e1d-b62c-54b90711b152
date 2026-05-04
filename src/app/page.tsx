@@ -68,15 +68,15 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-drinking-juice-food-complements_23-2149103205.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-drinking-juice-food-complements_23-2149103205.jpg?_wi=1",
           imageAlt: "Athlete performance",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/determined-woman-with-elastic-rope_23-2147752864.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/determined-woman-with-elastic-rope_23-2147752864.jpg?_wi=1",
           imageAlt: "Intense training",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/combination-makeup-textures_23-2150039245.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/combination-makeup-textures_23-2150039245.jpg?_wi=1",
           imageAlt: "Premium Whey",
         },
         {
@@ -166,7 +166,7 @@ export default function LandingPage() {
               text: "Sem subprodutos",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-drinking-juice-food-complements_23-2149103205.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-drinking-juice-food-complements_23-2149103205.jpg?_wi=2",
           imageAlt: "athlete supplements gym dark",
         },
         {
@@ -185,7 +185,7 @@ export default function LandingPage() {
               text: "Recuperação rápida",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/determined-woman-with-elastic-rope_23-2147752864.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/determined-woman-with-elastic-rope_23-2147752864.jpg?_wi=2",
           imageAlt: "athlete supplements gym dark",
         },
         {
@@ -204,7 +204,7 @@ export default function LandingPage() {
               text: "Envio imediato",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/combination-makeup-textures_23-2150039245.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/combination-makeup-textures_23-2150039245.jpg?_wi=2",
           imageAlt: "athlete supplements gym dark",
         },
       ]}
