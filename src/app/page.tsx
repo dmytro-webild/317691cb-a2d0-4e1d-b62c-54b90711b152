@@ -2,17 +2,12 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactText from '@/components/sections/contact/ContactText';
-import FaqDouble from '@/components/sections/faq/FaqDouble';
-import FeatureCardTen from '@/components/sections/feature/FeatureCardTen';
 import FooterCard from '@/components/sections/footer/FooterCard';
 import HeroBillboardCarousel from '@/components/sections/hero/HeroBillboardCarousel';
-import MetricCardSeven from '@/components/sections/metrics/MetricCardSeven';
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
-import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
-import TestimonialCardTwelve from '@/components/sections/testimonial/TestimonialCardTwelve';
-import { CheckCircle, Shield, Zap, MessageSquare, Package, Home, Check } from "lucide-react";
+import FeatureCardTen from '@/components/sections/feature/FeatureCardTen';
+import { Check, Package, Zap, MessageSquare } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -34,9 +29,7 @@ export default function LandingPage() {
       navItems={[
         { name: "Início", id: "hero" },
         { name: "Produtos", id: "products" },
-        { name: "Diferenciais", id: "features" },
-        { name: "Resultados", id: "metrics" },
-        { name: "Depoimentos", id: "testimonials" },
+        { name: "Status", id: "features" },
       ]}
       brandName="SHARK"
     />
@@ -46,13 +39,13 @@ export default function LandingPage() {
       <HeroBillboardCarousel
       background={{ variant: "sparkles-gradient" }}
       title="Pedido Confirmado!"
-      description="Obrigado por escolher a SHARK. Seu pedido #SK-88291 foi registrado com sucesso e está sendo preparado pela nossa equipe."
+      description="Parabéns! Seu pedido #SK-88291 foi confirmado com sucesso. Nossa equipe já está processando tudo e você receberá atualizações em tempo real pelo seu WhatsApp."
       tag="Sucesso no seu pedido!"
       tagIcon={Check}
       tagAnimation="blur-reveal"
       buttons={[
-        { text: "CONFIRMAR NO WHATSAPP", href: "https://wa.me/5500000000000" },
-        { text: "RASTREAR PEDIDO", href: "#tracking" }
+        { text: "NOTIFICAÇÕES NO WHATSAPP", href: "https://wa.me/5500000000000" },
+        { text: "VOLTAR À LOJA", href: "/" }
       ]}
       mediaItems={[
         { imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-drinking-juice-food-complements_23-2149103205.jpg", imageAlt: "Confirmation success" }
@@ -71,8 +64,8 @@ export default function LandingPage() {
         { id: "p1", name: "Shark Whey Protein", price: "R$ 159,90", imageSrc: "http://img.b2bpic.net/free-photo/plastic-jar_187299-45986.jpg" },
         { id: "p2", name: "Shark Creatina Pro", price: "R$ 99,90", imageSrc: "http://img.b2bpic.net/free-photo/bald-muscular-man-holding-chain_23-2147687680.jpg" }
       ]}
-      title="Resumo do seu pedido"
-      description="Verifique os itens incluídos na sua compra atual."
+      title="Itens do seu Pedido"
+      description="Resumo rápido do que você comprou."
     />
   </div>
 
@@ -83,11 +76,12 @@ export default function LandingPage() {
       useInvertedBackground={false}
       iconClassName="text-cyan-400"
       features={[
-        { title: "Status: Em Separação", description: "Estamos conferindo cada item para garantir a qualidade total que você espera.", media: { imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-break-gym_23-2148024284.jpg" }, items: [{ icon: Package, text: "Embalagem premium" }], reverse: false },
-        { title: "Rastreio Disponível", description: "O código de rastreamento será atualizado em até 24h úteis neste painel.", media: { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-water-bottle_23-2149734741.jpg" }, items: [{ icon: Zap, text: "Atualizações via WhatsApp" }], reverse: true },
+        { title: "Processamento Concluído", description: "Seu pedido foi aprovado e agora segue para a área de embalagem blindada.", media: { imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-break-gym_23-2148024284.jpg" }, items: [{ icon: Package, text: "Qualidade Premium" }], reverse: false },
+        { title: "Suporte via WhatsApp", description: "Qualquer dúvida sobre a entrega, basta clicar no botão abaixo para falar com nosso time de especialistas.", media: { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-holding-water-bottle_23-2149734741.jpg" }, items: [{ icon: MessageSquare, text: "Atendimento humano" }], reverse: true },
       ]}
-      title="Acompanhamento e suporte"
-      description="Tudo o que você precisa saber sobre o status da sua entrega."
+      title="O que acontece agora?"
+      description="Acompanhe cada etapa até a entrega no seu endereço."
+      buttons={[{ text: "FALAR COM SUPORTE", href: "https://wa.me/5500000000000" }]}
     />
   </div>
 
