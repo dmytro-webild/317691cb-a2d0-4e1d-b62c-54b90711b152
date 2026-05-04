@@ -65,12 +65,12 @@ export default function LandingPage() {
       gridVariant="two-columns-alternating-heights"
       useInvertedBackground={false}
       products={[
-        { id: "p1", name: "Shark Whey Protein", price: "R$ 159,90", imageSrc: "http://img.b2bpic.net/free-photo/plastic-jar_187299-45986.jpg", priceButtonProps: { children: "COMPRAR AGORA" } },
-        { id: "p2", name: "Shark Creatina Pro", price: "R$ 99,90", imageSrc: "http://img.b2bpic.net/free-photo/bald-muscular-man-holding-chain_23-2147687680.jpg", priceButtonProps: { children: "GARANTIR O MEU" } },
-        { id: "p3", name: "Shark Pre-Workout X", price: "R$ 129,90", imageSrc: "http://img.b2bpic.net/free-photo/protein-powder_187299-45979.jpg", priceButtonProps: { children: "QUERO RESULTADO" } },
-        { id: "p4", name: "BCAA Complex", price: "R$ 89,90", imageSrc: "http://img.b2bpic.net/free-photo/futuristic-representation-water-bottle_23-2151048099.jpg", priceButtonProps: { children: "COMPRAR AGORA" } },
-        { id: "p5", name: "Glutamina Max", price: "R$ 119,90", imageSrc: "http://img.b2bpic.net/free-photo/man-with-medical-mask-using-hand-sanitizer-gym_23-2148766043.jpg", priceButtonProps: { children: "GARANTIR O MEU" } },
-        { id: "p6", name: "Shark Multivitamin", price: "R$ 79,90", imageSrc: "http://img.b2bpic.net/free-photo/preparing-healthy-oatmeal-porridge-eating-jar-natural-yoghurt-wholenut-ripe-blueberry-strawberry-oat-mix-together-fresh-organic-snack-health-diet-concept-idea-breakfast_273609-38200.jpg", priceButtonProps: { children: "QUERO RESULTADO" } },
+        { id: "p1", name: "Shark Whey Protein", price: "R$ 159,90", imageSrc: "http://img.b2bpic.net/free-photo/plastic-jar_187299-45986.jpg" },
+        { id: "p2", name: "Shark Creatina Pro", price: "R$ 99,90", imageSrc: "http://img.b2bpic.net/free-photo/bald-muscular-man-holding-chain_23-2147687680.jpg" },
+        { id: "p3", name: "Shark Pre-Workout X", price: "R$ 129,90", imageSrc: "http://img.b2bpic.net/free-photo/protein-powder_187299-45979.jpg" },
+        { id: "p4", name: "BCAA Complex", price: "R$ 89,90", imageSrc: "http://img.b2bpic.net/free-photo/futuristic-representation-water-bottle_23-2151048099.jpg" },
+        { id: "p5", name: "Glutamina Max", price: "R$ 119,90", imageSrc: "http://img.b2bpic.net/free-photo/man-with-medical-mask-using-hand-sanitizer-gym_23-2148766043.jpg" },
+        { id: "p6", name: "Shark Multivitamin", price: "R$ 79,90", imageSrc: "http://img.b2bpic.net/free-photo/preparing-healthy-oatmeal-porridge-eating-jar-natural-yoghurt-wholenut-ripe-blueberry-strawberry-oat-mix-together-fresh-organic-snack-health-diet-concept-idea-breakfast_273609-38200.jpg" },
       ]}
       title="Catálogo de Alta Performance"
       description="Nossos suplementos são desenhados para quebrar platôs. Escolha a sua arma e conquiste a evolução máxima hoje mesmo."
