@@ -73,7 +73,7 @@ export default function LandingPage() {
         { id: "p6", name: "Shark Multivitamin", price: "R$ 79,90", imageSrc: "http://img.b2bpic.net/free-photo/preparing-healthy-oatmeal-porridge-eating-jar-natural-yoghurt-wholenut-ripe-blueberry-strawberry-oat-mix-together-fresh-organic-snack-health-diet-concept-idea-breakfast_273609-38200.jpg" },
       ]}
       title="Catálogo de Alta Performance"
-      description="Apenas o essencial, sem enrolação. Os três pilares para sua evolução física."
+      description="Nossos produtos baseiam-se nos 'Três Pilares': Pureza, Potência e Procedência. Escolha a solução certa para elevar o seu rendimento diário."
     />
   </div>
 
