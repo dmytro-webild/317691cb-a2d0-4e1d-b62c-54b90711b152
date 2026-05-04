@@ -82,7 +82,7 @@ export default function LandingPage() {
       ]}
       title="O que acontece agora?"
       description="Acompanhe cada etapa até a entrega no seu endereço."
-      buttons={[{ text: "FALAR COM SUPORTE", href: "https://wa.me/5500000000000" }]}
+      buttons={[{ text: "FALAR COM UM ESPECIALISTA", href: "https://wa.me/5500000000000" }]}
     />
   </div>
 
