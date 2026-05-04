@@ -177,7 +177,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       background={{ variant: "gradient-bars" }}
       text="Pronto para sair da média?"
-      buttons={[{ text: "Falar com suporte", href: "#" }]}
+      buttons={[{ text: "Falar com especialista agora", href: "#" }]}
     />
   </div>
 
